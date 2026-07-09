@@ -1,0 +1,9 @@
+[package]
+name = "weifmt"
+version = "0.1.0"
+edition = "2021"
+authors = ["ladfvs"]
+description = "Format wei amounts as decimal ether strings without floating point"
+license = "MIT"
+
+[dependencies]
